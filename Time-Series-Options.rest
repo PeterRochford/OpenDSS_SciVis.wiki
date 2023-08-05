@@ -1,0 +1,100 @@
+An exhaustive list of options is available to customize the appearance of the time series plots and are listed below for convenience of reference. The format for their use is "option = value". For example, to produce a time series plot with a blue dashed line, the command would appear as (cf. example02.py):
+
+osv.time_series_plot(tsdata, linespec = 'b--')
+
+These options can also be obtained by calling the target diagram function without arguments at a Python command line:
+::
+
+% python
+
+>>> import opendss_scivis as osv
+
+>>> osv.get_time_series_plot_options()
+
+General Options
+---------------
+
+.. list-table::
+   :widths: 2 10
+
+   * - colormap
+     - 'on' / 'off' (default): Switch to map color shading of markers to colormap ("on") or min to max range of RMSDz values ("off"). Set to same value as option "nonRMSDz".
+   * - overlay
+     - 'on' / 'off' (default): Switch to overlay current statistics on target diagram. Only markers will be displayed.
+
+Marker Options
+--------------
+
+.. list-table::
+   :widths: 2 10
+
+   * - MarkerDisplayed
+     - 'line' (default): To get a continuous line
+   * - 
+     - 'marker': To display only markers at provided points
+
+Options when MarkerDisplayed is 'line'
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. list-table::
+   :widths: 2 10
+
+   * - linespec
+     - Line specification (default solid black, 'k-')
+   * - linewidth
+     - Line width specification (default rcParams 'lines.linewidth')
+
+Options when MarkerDisplayed is 'marker'
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+.. list-table::
+   :widths: 2 10
+
+   * - alpha
+     - Blending of symbol face color (0.0 transparent through 1.0 opaque) (Default: 1.0)
+   * - markerColor
+     - Single color to use for all markers (Default: None)
+   * - markerLabel
+     - Labels for markers. (Default: '')
+   * - markerLabelColor
+     - Marker label color (Default: black)
+   * - markerLegend
+     - 'on' / 'off' (default): Use legend for markers
+   * - markers
+     - Dictionary providing individual control of the marker label, label color, symbol, size, face color, and edge color. (Default: none)
+   * - markerSize
+     - Marker size (Default: 10)
+   * - markerSymbol
+     - Marker symbol (Default: 'o')
+
+Axes Options
+------------
+
+.. list-table::
+   :widths: 2 10
+
+   * - axislim
+     - Axes limits [xmin, xmax, ymin, ymax] (Default: data values)
+   * - ticks
+     - Define tick positions (default is that used by axis function)
+   * - xtickLabelPos
+     - Position of the tick labels along the x-axis (empty by default)
+   * - ytickLabelPos
+     - Position of the tick labels along the y-axis (empty by default)
+
+Plot Options
+---------------
+
+.. list-table::
+   :widths: 2 10
+
+   * - plottype
+     - Type of x-y plot
+   * - 
+     - 'linear': Standard linear plot (Default)
+   * - 
+     - 'loglog': Log scaling on both the x and y axis
+   * - 
+     - 'semilogx': Log scaling on the x axis
+   * - 
+     - 'semilogy': Log scaling on the y axis
