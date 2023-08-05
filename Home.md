@@ -27,7 +27,7 @@ An easy tutorial is provided here in the form of a series of example scripts to 
 Examples will be added over time as the OpenDSS_SciVis package continues to evolve. 
 
 ## Time Series Plots
-* [Time Series Options](https://github.com/PeterRochford/SkillMetrics/wiki/Target-Diagram-Options)
+* [Time Series Options](https://github.com/kevinwuw/OpenDSS_SciVis/wiki/Time-Series-Options)
 * [Example 1](https://github.com/kevinwuw/OpenDSS_SciVis/wiki/Examples:-Target-Diagrams#target-diagram-example-1) ([Example01.py](https://github.com/kevinwuw/OpenDSS_SciVis/blob/master/Examples/Example01.py), [Example01.png](https://github.com/kevinwuw/OpenDSS_SciVis/blob/master/Examples/target1_example.png), data file: [Example01.zip](https://github.com/kevinwuw/OpenDSS_SciVis/blob/master/Examples/Example01.zip))
 
 # Plotting Options
