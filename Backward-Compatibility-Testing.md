@@ -1,8 +1,8 @@
-# Summary (TO BE IMPLEMENTED)
+# Summary
 
 A script is available for backward compatibility testing of the OpenDSS_SciVis package when implementing updates or new capabilities. This is done to ensure code updates retain backward compatibility of the diagrams created, and to safeguard the occurrence of bugs when new capabilities are implemented. This is accomplished by comparing the images in the plots created by the example scripts against the reference ones posted on GitHub, e.g. example01.png with respect to example01_ref.png. 
 
-The [test_plots.py](https://github.com/kevinwuw/OpenDSS_SciVis/blob/master/Test/test_plots.py) script facilitates identification of undesired side effects of updates related to the generation of time series plots using the existing examples.
+The [test_plots.py](https://github.com/kevinwuw/OpenDSS_SciVis/blob/main/Test/test_plots.py) script facilitates identification of undesired side effects of updates related to the generation of time series plots using the existing examples.
 
 It supports the following arguments as options. 
 
@@ -36,7 +36,15 @@ The list of scripts to be processed must be assigned to `SCRIPTS_TESTED` as a li
 
 An example of the script output for only example target diagrams is shown below. The list of files are processed in sorted alphabetical order.
 
-(REMAINS TO BE WRITTEN)
+`$ python test_plots.py`
+
+`Executing 2 scripts in sequence:`
+
+ `01:   0.05% distance between 'example01_ref.png' and 'example01.png', GOOD.`
+
+ `02:   0.00% distance between 'example02_ref.png' and 'example02.png', GOOD.`
+
+`New files were kept after comparison.`
 
 It is expected that test cases will be added over time as the OpenDSS_SciVis package continues to evolve. 
 
