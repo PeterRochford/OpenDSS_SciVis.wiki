@@ -9,7 +9,7 @@ These options can also be obtained by calling the target diagram function withou
 
 >>> import opendss_scivis as osv
 
->>> osv.get_time_series_plot_options()
+>>> osv.time_series_plot()
 
 General Options
 ---------------
