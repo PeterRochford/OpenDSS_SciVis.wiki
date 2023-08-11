@@ -2,15 +2,15 @@
 
 This Python package contains a collection functions for conveniently accessing and plotting data in the Comma-Separated Value (CSV) files  produced by the [OpenDSS](https://sourceforge.net/p/electricdss/wiki/Home) software application. OpenDSS is an electric power Distribution System Simulator (DSS) designed to support distributed energy resource (DER) grid integration and grid modernization. It enables engineers to perform complex analyses using a flexible, customization, and easy to use platform intended specifically to meet current and future distribution system challenges and provides a foundation for understanding and integrating new technologies and resources.
 
-# Installation (TO BE IMPLEMENTED)
+# Installation
 
-To install the package simply use the pip3 command:
+To install the package simply use the pip command:
 
-`pip3 install OpenDSS_SciVis`
+`pip install OpenDSS_SciVis`
 
 If you are upgrading the package then include the upgrade option:
 
-`pip3 install OpenDSS_SciVis --upgrade`
+`pip install OpenDSS_SciVis --upgrade`
 
 Note that OpenDSS_SciVis only supports Python 3. Using `pip` to install may therefore not work. 
 
