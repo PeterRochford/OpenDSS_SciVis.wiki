@@ -14,7 +14,7 @@ If you are upgrading the package then include the upgrade option:
 
 Note that OpenDSS_SciVis only supports Python 3. Using `pip` to install may therefore not work. 
 
-# Diagram Examples
+# Figure Examples
 
 The plots produced by the several examples posted on this wiki can be viewed by following the links shown below. This is a useful starting point for users looking to identify the best example from which to begin plotting the OpenDSS data for their specific need by modifying the accompanying Python script.
 
