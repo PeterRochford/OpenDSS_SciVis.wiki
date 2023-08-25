@@ -48,6 +48,10 @@ An example of the script output for only example target diagrams is shown below.
 
 It is expected that test cases will be added over time as the OpenDSS_SciVis package continues to evolve. 
 
+# Download Regression Tests
+
+A zip file containing the scripts and PNG files needed to execute backward compatibility testing is available [here](https://github.com/PeterRochford/OpenDSS_SciVis/blob/master/Test/Test.zip). It can be found in the [Test](https://github.com/PeterRochford/OpenDSS_SciVis/blob/master/Test) folder and is provided for ease of download. 
+
 # Author
 
 A heartfelt thank you is given to the author for this time saving contribution that was first used in the SkillMetrics package. 
